@@ -1,4 +1,4 @@
-# Auto-Spec-AI ![Version](https://img.shields.io/badge/version-0.1.0-blue)
+# Auto-Spec-AI 
 
 Auto-Spec-AI is a command-line tool designed to generate OpenAPI 3.1.0 compatible documentation for any project using Large Language Models (LLMs). It is particularly useful for large projects that lack comprehensive API documentation. Auto-Spec-AI allows developers to either generate documentation via a YAML configuration file or by specifying individual routes, methods, and controllers directly via the CLI.
 
