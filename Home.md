@@ -2,30 +2,6 @@
 
 Auto-Spec-AI is a command-line tool designed to generate OpenAPI 3.1.0 compatible documentation for any project using Large Language Models (LLMs). It is particularly useful for large projects that lack comprehensive API documentation. Auto-Spec-AI allows developers to either generate documentation via a YAML configuration file or by specifying individual routes, methods, and controllers directly via the CLI.
 
-## Table of Contents
-
-- [Auto-Spec-AI](#auto-spec-ai)
-- [Overview](#overview)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Usage](#usage)
-  - [1. Using a Configuration File](#1-using-a-configuration-file)
-  - [2. Generating Documentation for a Single Route](#2-generating-documentation-for-a-single-route)
-  - [3. Using Multiple Controllers for a Single Route](#3-using-multiple-controllers-for-a-single-route)
-- [Configuration](#configuration)
-  - [Example Configuration File](#example-configuration-file)
-  - [Configuration Fields](#configuration-fields)
-  - [How to Use the Configuration File](#how-to-use-the-configuration-file)
-- [CLI Arguments](#cli-arguments)
-- [System Prompt](#system-prompt)
-  - [Using a Custom System Prompt](#using-a-custom-system-prompt)
-  - [System Prompt File Format](#system-prompt-file-format)
-  - [Default System Prompt](#default-system-prompt)
-- [Examples](#examples)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
-
 ## Overview
 
 Auto-Spec-AI is a CLI-based tool built with Rust that automates the generation of API documentation in the OpenAPI 3.1.0 format. By leveraging Large Language Models (LLMs), Auto-Spec-AI simplifies the process of creating detailed API specifications for projects with extensive microservice architectures.
